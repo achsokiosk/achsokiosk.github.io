@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Achsokiosk – TikTok-Anmeldung</title>
+<style>body{font:16px system-ui,sans-serif;max-width:34rem;margin:3rem auto;padding:0 1rem;line-height:1.5}code{word-break:break-all;display:block;padding:.6rem;background:#eee;border-radius:6px}</style></head>
+<body><h1>TikTok-Anmeldung</h1>
+<p id="m">Warte auf Antwort von TikTok …</p><code id="c" hidden></code>
+<p><small>Diese Seite speichert und sendet nichts. Der Code wird nur hier angezeigt, damit der Kanalbetreiber ihn kopieren kann.</small></p>
+<script>
+var p=new URLSearchParams(location.search),m=document.getElementById('m'),c=document.getElementById('c');
+if(p.get('code')){m.textContent='Anmeldung erfolgreich. Kopiere diesen Code ins Terminal:';c.hidden=false;c.textContent=p.get('code');}
+else if(p.get('error')){m.textContent='Fehler: '+p.get('error')+' '+(p.get('error_description')||'');}
+else{m.textContent='Kein Code vorhanden. Diese Seite wird nur von TikTok nach der Anmeldung aufgerufen.';}
+</script></body></html>
