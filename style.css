@@ -92,7 +92,6 @@ main, footer { max-width: 960px; margin: 0 auto; }
 .kanaele a:hover, .kanaele a:focus-visible { transform: translateY(-4px) scale(1.06); background: #fff; }
 .kanaele .k-youtube:hover, .kanaele .k-youtube:focus-visible { color: #FF0000; }
 .kanaele .k-tiktok:hover, .kanaele .k-tiktok:focus-visible { color: #000000; }
-.kanaele .k-instagram:hover, .kanaele .k-instagram:focus-visible { color: #E4405F; }
 .kanaele .k-facebook:hover, .kanaele .k-facebook:focus-visible { color: #0866FF; }
 
 
